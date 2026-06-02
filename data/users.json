@@ -1,0 +1,1037 @@
+[
+    {
+        "id": 1,
+        "name": "Ana Lima",
+        "age": 25,
+        "purchases": [
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Bruno Ferreira",
+        "age": 27,
+        "purchases": [
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Camila Souza",
+        "age": 30,
+        "purchases": [
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Diego Almeida",
+        "age": 22,
+        "purchases": [
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" },
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Eduarda Nunes",
+        "age": 28,
+        "purchases": [
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" },
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Felipe Martins",
+        "age": 19,
+        "purchases": [
+            { "id": 8, "name": "Boné Estiloso", "category": "acessórios", "price": 39.99, "color": "preto" },
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Gabriela Ramos",
+        "age": 34,
+        "purchases": [
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" },
+            { "id": 22, "name": "Sapatilha Elegante", "category": "calçados", "price": 119.99, "color": "nude" },
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Henrique Costa",
+        "age": 45,
+        "purchases": [
+            { "id": 11, "name": "Notebook Ultrafino", "category": "eletrônicos", "price": 3299.99, "color": "prata" },
+            { "id": 35, "name": "Teclado Mecânico", "category": "eletrônicos", "price": 349.99, "color": "preto" },
+            { "id": 15, "name": "Mouse Sem Fio", "category": "eletrônicos", "price": 59.99, "color": "preto" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Isabela Torres",
+        "age": 23,
+        "purchases": [
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" },
+            { "id": 15, "name": "Mouse Sem Fio", "category": "eletrônicos", "price": 59.99, "color": "preto" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 10,
+        "name": "João Pereira",
+        "age": 38,
+        "purchases": [
+            { "id": 21, "name": "Bota de Couro", "category": "calçados", "price": 249.99, "color": "marrom" },
+            { "id": 25, "name": "Cinto de Couro", "category": "acessórios", "price": 59.99, "color": "marrom" },
+            { "id": 26, "name": "Carteira de Couro", "category": "acessórios", "price": 79.99, "color": "preto" },
+            { "id": 27, "name": "Perfume Masculino", "category": "beleza", "price": 189.99, "color": "dourado" }
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Karen Oliveira",
+        "age": 29,
+        "purchases": [
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" },
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" },
+            { "id": 7, "name": "Sandália Casual", "category": "calçados", "price": 69.99, "color": "bege" }
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Lucas Rodrigues",
+        "age": 21,
+        "purchases": [
+            { "id": 32, "name": "Livro de Ficção Científica", "category": "livros", "price": 49.99, "color": "vermelho" },
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 18, "name": "Moletom com Capuz", "category": "vestuário", "price": 119.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Mariana Vieira",
+        "age": 32,
+        "purchases": [
+            { "id": 12, "name": "Tablet 10 Polegadas", "category": "eletrônicos", "price": 899.99, "color": "preto" },
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Nathan Santos",
+        "age": 26,
+        "purchases": [
+            { "id": 13, "name": "Câmera de Ação", "category": "eletrônicos", "price": 649.99, "color": "preto" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" }
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Olivia Mendes",
+        "age": 41,
+        "purchases": [
+            { "id": 16, "name": "Jaqueta de Couro", "category": "vestuário", "price": 299.99, "color": "preto" },
+            { "id": 24, "name": "Sapato Social", "category": "calçados", "price": 199.99, "color": "preto" },
+            { "id": 27, "name": "Perfume Masculino", "category": "beleza", "price": 189.99, "color": "dourado" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Paulo Gomes",
+        "age": 55,
+        "purchases": [
+            { "id": 11, "name": "Notebook Ultrafino", "category": "eletrônicos", "price": 3299.99, "color": "prata" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" },
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 17,
+        "name": "Roberta Carvalho",
+        "age": 36,
+        "purchases": [
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" },
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" }
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Samuel Castro",
+        "age": 18,
+        "purchases": [
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 8, "name": "Boné Estiloso", "category": "acessórios", "price": 39.99, "color": "preto" },
+            { "id": 23, "name": "Chinelo de Borracha", "category": "calçados", "price": 29.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Tatiana Barbosa",
+        "age": 33,
+        "purchases": [
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" },
+            { "id": 7, "name": "Sandália Casual", "category": "calçados", "price": 69.99, "color": "bege" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Uriel Freitas",
+        "age": 24,
+        "purchases": [
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" },
+            { "id": 35, "name": "Teclado Mecânico", "category": "eletrônicos", "price": 349.99, "color": "preto" },
+            { "id": 32, "name": "Livro de Ficção Científica", "category": "livros", "price": 49.99, "color": "vermelho" }
+        ]
+    },
+    {
+        "id": 21,
+        "name": "Vanessa Monteiro",
+        "age": 31,
+        "purchases": [
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" },
+            { "id": 19, "name": "Blusa Social", "category": "vestuário", "price": 89.99, "color": "azul" },
+            { "id": 22, "name": "Sapatilha Elegante", "category": "calçados", "price": 119.99, "color": "nude" }
+        ]
+    },
+    {
+        "id": 22,
+        "name": "Wagner Lima",
+        "age": 47,
+        "purchases": [
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" },
+            { "id": 26, "name": "Carteira de Couro", "category": "acessórios", "price": 79.99, "color": "preto" },
+            { "id": 25, "name": "Cinto de Couro", "category": "acessórios", "price": 59.99, "color": "marrom" }
+        ]
+    },
+    {
+        "id": 23,
+        "name": "Xuxa Pinheiro",
+        "age": 52,
+        "purchases": [
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 24,
+        "name": "Yago Correia",
+        "age": 20,
+        "purchases": [
+            { "id": 8, "name": "Boné Estiloso", "category": "acessórios", "price": 39.99, "color": "preto" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" },
+            { "id": 18, "name": "Moletom com Capuz", "category": "vestuário", "price": 119.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 25,
+        "name": "Zara Nascimento",
+        "age": 27,
+        "purchases": [
+            { "id": 13, "name": "Câmera de Ação", "category": "eletrônicos", "price": 649.99, "color": "preto" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" }
+        ]
+    },
+    {
+        "id": 26,
+        "name": "Alexandre Duarte",
+        "age": 43,
+        "purchases": [
+            { "id": 11, "name": "Notebook Ultrafino", "category": "eletrônicos", "price": 3299.99, "color": "prata" },
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" },
+            { "id": 27, "name": "Perfume Masculino", "category": "beleza", "price": 189.99, "color": "dourado" }
+        ]
+    },
+    {
+        "id": 27,
+        "name": "Beatriz Azevedo",
+        "age": 26,
+        "purchases": [
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" },
+            { "id": 32, "name": "Livro de Ficção Científica", "category": "livros", "price": 49.99, "color": "vermelho" },
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 15, "name": "Mouse Sem Fio", "category": "eletrônicos", "price": 59.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 28,
+        "name": "Carlos Eduardo",
+        "age": 35,
+        "purchases": [
+            { "id": 16, "name": "Jaqueta de Couro", "category": "vestuário", "price": 299.99, "color": "preto" },
+            { "id": 21, "name": "Bota de Couro", "category": "calçados", "price": 249.99, "color": "marrom" },
+            { "id": 25, "name": "Cinto de Couro", "category": "acessórios", "price": 59.99, "color": "marrom" }
+        ]
+    },
+    {
+        "id": 29,
+        "name": "Débora Silveira",
+        "age": 29,
+        "purchases": [
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" },
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" },
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 30,
+        "name": "Eduardo Fonseca",
+        "age": 39,
+        "purchases": [
+            { "id": 35, "name": "Teclado Mecânico", "category": "eletrônicos", "price": 349.99, "color": "preto" },
+            { "id": 15, "name": "Mouse Sem Fio", "category": "eletrônicos", "price": 59.99, "color": "preto" },
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 31,
+        "name": "Fernanda Araujo",
+        "age": 23,
+        "purchases": [
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 18, "name": "Moletom com Capuz", "category": "vestuário", "price": 119.99, "color": "cinza" },
+            { "id": 23, "name": "Chinelo de Borracha", "category": "calçados", "price": 29.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 32,
+        "name": "Gustavo Leal",
+        "age": 50,
+        "purchases": [
+            { "id": 24, "name": "Sapato Social", "category": "calçados", "price": 199.99, "color": "preto" },
+            { "id": 19, "name": "Blusa Social", "category": "vestuário", "price": 89.99, "color": "azul" },
+            { "id": 26, "name": "Carteira de Couro", "category": "acessórios", "price": 79.99, "color": "preto" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 33,
+        "name": "Helena Borges",
+        "age": 37,
+        "purchases": [
+            { "id": 12, "name": "Tablet 10 Polegadas", "category": "eletrônicos", "price": 899.99, "color": "preto" },
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 34,
+        "name": "Igor Melo",
+        "age": 21,
+        "purchases": [
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" },
+            { "id": 8, "name": "Boné Estiloso", "category": "acessórios", "price": 39.99, "color": "preto" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" }
+        ]
+    },
+    {
+        "id": 35,
+        "name": "Juliana Ribeiro",
+        "age": 44,
+        "purchases": [
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" },
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" },
+            { "id": 22, "name": "Sapatilha Elegante", "category": "calçados", "price": 119.99, "color": "nude" }
+        ]
+    },
+    {
+        "id": 36,
+        "name": "Kleber Campos",
+        "age": 28,
+        "purchases": [
+            { "id": 13, "name": "Câmera de Ação", "category": "eletrônicos", "price": 649.99, "color": "preto" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" }
+        ]
+    },
+    {
+        "id": 37,
+        "name": "Leticia Teixeira",
+        "age": 31,
+        "purchases": [
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" },
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 7, "name": "Sandália Casual", "category": "calçados", "price": 69.99, "color": "bege" }
+        ]
+    },
+    {
+        "id": 38,
+        "name": "Marcos Cunha",
+        "age": 58,
+        "purchases": [
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 32, "name": "Livro de Ficção Científica", "category": "livros", "price": 49.99, "color": "vermelho" },
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 39,
+        "name": "Natalia Paes",
+        "age": 25,
+        "purchases": [
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" },
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" }
+        ]
+    },
+    {
+        "id": 40,
+        "name": "Oscar Guimarães",
+        "age": 48,
+        "purchases": [
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" },
+            { "id": 16, "name": "Jaqueta de Couro", "category": "vestuário", "price": 299.99, "color": "preto" },
+            { "id": 24, "name": "Sapato Social", "category": "calçados", "price": 199.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 41,
+        "name": "Priscila Vaz",
+        "age": 22,
+        "purchases": [
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 12, "name": "Tablet 10 Polegadas", "category": "eletrônicos", "price": 899.99, "color": "preto" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 42,
+        "name": "Rafael Tosta",
+        "age": 33,
+        "purchases": [
+            { "id": 35, "name": "Teclado Mecânico", "category": "eletrônicos", "price": 349.99, "color": "preto" },
+            { "id": 11, "name": "Notebook Ultrafino", "category": "eletrônicos", "price": 3299.99, "color": "prata" },
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 43,
+        "name": "Simone Alves",
+        "age": 40,
+        "purchases": [
+            { "id": 19, "name": "Blusa Social", "category": "vestuário", "price": 89.99, "color": "azul" },
+            { "id": 22, "name": "Sapatilha Elegante", "category": "calçados", "price": 119.99, "color": "nude" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 44,
+        "name": "Thiago Esteves",
+        "age": 19,
+        "purchases": [
+            { "id": 8, "name": "Boné Estiloso", "category": "acessórios", "price": 39.99, "color": "preto" },
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 23, "name": "Chinelo de Borracha", "category": "calçados", "price": 29.99, "color": "azul" },
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 45,
+        "name": "Ursula Matos",
+        "age": 53,
+        "purchases": [
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" },
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 46,
+        "name": "Victor Macedo",
+        "age": 30,
+        "purchases": [
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" },
+            { "id": 13, "name": "Câmera de Ação", "category": "eletrônicos", "price": 649.99, "color": "preto" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 47,
+        "name": "Wanessa Rocha",
+        "age": 36,
+        "purchases": [
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" },
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" },
+            { "id": 7, "name": "Sandália Casual", "category": "calçados", "price": 69.99, "color": "bege" }
+        ]
+    },
+    {
+        "id": 48,
+        "name": "Xisto Andrade",
+        "age": 44,
+        "purchases": [
+            { "id": 21, "name": "Bota de Couro", "category": "calçados", "price": 249.99, "color": "marrom" },
+            { "id": 16, "name": "Jaqueta de Couro", "category": "vestuário", "price": 299.99, "color": "preto" },
+            { "id": 27, "name": "Perfume Masculino", "category": "beleza", "price": 189.99, "color": "dourado" }
+        ]
+    },
+    {
+        "id": 49,
+        "name": "Yasmin Franco",
+        "age": 20,
+        "purchases": [
+            { "id": 18, "name": "Moletom com Capuz", "category": "vestuário", "price": 119.99, "color": "cinza" },
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" },
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 50,
+        "name": "Zenon Queiroz",
+        "age": 62,
+        "purchases": [
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" },
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" }
+        ]
+    },
+    {
+        "id": 51,
+        "name": "Amanda Pereira",
+        "age": 24,
+        "purchases": [
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" },
+            { "id": 18, "name": "Moletom com Capuz", "category": "vestuário", "price": 119.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 52,
+        "name": "Bernardo Lopes",
+        "age": 42,
+        "purchases": [
+            { "id": 11, "name": "Notebook Ultrafino", "category": "eletrônicos", "price": 3299.99, "color": "prata" },
+            { "id": 35, "name": "Teclado Mecânico", "category": "eletrônicos", "price": 349.99, "color": "preto" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" },
+            { "id": 26, "name": "Carteira de Couro", "category": "acessórios", "price": 79.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 53,
+        "name": "Carla Moreira",
+        "age": 27,
+        "purchases": [
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" },
+            { "id": 22, "name": "Sapatilha Elegante", "category": "calçados", "price": 119.99, "color": "nude" },
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" }
+        ]
+    },
+    {
+        "id": 54,
+        "name": "Davi Cardoso",
+        "age": 17,
+        "purchases": [
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" },
+            { "id": 8, "name": "Boné Estiloso", "category": "acessórios", "price": 39.99, "color": "preto" },
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 23, "name": "Chinelo de Borracha", "category": "calçados", "price": 29.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 55,
+        "name": "Elisa Cunha",
+        "age": 35,
+        "purchases": [
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" },
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" },
+            { "id": 7, "name": "Sandália Casual", "category": "calçados", "price": 69.99, "color": "bege" }
+        ]
+    },
+    {
+        "id": 56,
+        "name": "Fábio Nogueira",
+        "age": 46,
+        "purchases": [
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" },
+            { "id": 24, "name": "Sapato Social", "category": "calçados", "price": 199.99, "color": "preto" },
+            { "id": 19, "name": "Blusa Social", "category": "vestuário", "price": 89.99, "color": "azul" },
+            { "id": 27, "name": "Perfume Masculino", "category": "beleza", "price": 189.99, "color": "dourado" }
+        ]
+    },
+    {
+        "id": 57,
+        "name": "Gisele Tavares",
+        "age": 29,
+        "purchases": [
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" },
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 7, "name": "Sandália Casual", "category": "calçados", "price": 69.99, "color": "bege" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 58,
+        "name": "Hélio Braga",
+        "age": 56,
+        "purchases": [
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" },
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 59,
+        "name": "Ingrid Cavalcanti",
+        "age": 22,
+        "purchases": [
+            { "id": 12, "name": "Tablet 10 Polegadas", "category": "eletrônicos", "price": 899.99, "color": "preto" },
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 18, "name": "Moletom com Capuz", "category": "vestuário", "price": 119.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 60,
+        "name": "Joaquim Barros",
+        "age": 61,
+        "purchases": [
+            { "id": 32, "name": "Livro de Ficção Científica", "category": "livros", "price": 49.99, "color": "vermelho" },
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" },
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 61,
+        "name": "Lara Magalhães",
+        "age": 26,
+        "purchases": [
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" },
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" },
+            { "id": 22, "name": "Sapatilha Elegante", "category": "calçados", "price": 119.99, "color": "nude" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" }
+        ]
+    },
+    {
+        "id": 62,
+        "name": "Murilo Farias",
+        "age": 32,
+        "purchases": [
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 13, "name": "Câmera de Ação", "category": "eletrônicos", "price": 649.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 63,
+        "name": "Nicole Brito",
+        "age": 19,
+        "purchases": [
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 8, "name": "Boné Estiloso", "category": "acessórios", "price": 39.99, "color": "preto" },
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 64,
+        "name": "Otávio Rezende",
+        "age": 37,
+        "purchases": [
+            { "id": 35, "name": "Teclado Mecânico", "category": "eletrônicos", "price": 349.99, "color": "preto" },
+            { "id": 15, "name": "Mouse Sem Fio", "category": "eletrônicos", "price": 59.99, "color": "preto" },
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 65,
+        "name": "Patrícia Sena",
+        "age": 48,
+        "purchases": [
+            { "id": 16, "name": "Jaqueta de Couro", "category": "vestuário", "price": 299.99, "color": "preto" },
+            { "id": 21, "name": "Bota de Couro", "category": "calçados", "price": 249.99, "color": "marrom" },
+            { "id": 25, "name": "Cinto de Couro", "category": "acessórios", "price": 59.99, "color": "marrom" }
+        ]
+    },
+    {
+        "id": 66,
+        "name": "Quirino Dias",
+        "age": 23,
+        "purchases": [
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" }
+        ]
+    },
+    {
+        "id": 67,
+        "name": "Renata Salles",
+        "age": 39,
+        "purchases": [
+            { "id": 19, "name": "Blusa Social", "category": "vestuário", "price": 89.99, "color": "azul" },
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" },
+            { "id": 24, "name": "Sapato Social", "category": "calçados", "price": 199.99, "color": "preto" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 68,
+        "name": "Sandro Mendonça",
+        "age": 54,
+        "purchases": [
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" },
+            { "id": 26, "name": "Carteira de Couro", "category": "acessórios", "price": 79.99, "color": "preto" },
+            { "id": 27, "name": "Perfume Masculino", "category": "beleza", "price": 189.99, "color": "dourado" }
+        ]
+    },
+    {
+        "id": 69,
+        "name": "Tereza Fontes",
+        "age": 44,
+        "purchases": [
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" },
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" },
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" },
+            { "id": 22, "name": "Sapatilha Elegante", "category": "calçados", "price": 119.99, "color": "nude" }
+        ]
+    },
+    {
+        "id": 70,
+        "name": "Ulisses Pinto",
+        "age": 28,
+        "purchases": [
+            { "id": 13, "name": "Câmera de Ação", "category": "eletrônicos", "price": 649.99, "color": "preto" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" }
+        ]
+    },
+    {
+        "id": 71,
+        "name": "Vera Cruz",
+        "age": 51,
+        "purchases": [
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 72,
+        "name": "William Abreu",
+        "age": 34,
+        "purchases": [
+            { "id": 11, "name": "Notebook Ultrafino", "category": "eletrônicos", "price": 3299.99, "color": "prata" },
+            { "id": 15, "name": "Mouse Sem Fio", "category": "eletrônicos", "price": 59.99, "color": "preto" },
+            { "id": 35, "name": "Teclado Mecânico", "category": "eletrônicos", "price": 349.99, "color": "preto" },
+            { "id": 12, "name": "Tablet 10 Polegadas", "category": "eletrônicos", "price": 899.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 73,
+        "name": "Ximena Pires",
+        "age": 21,
+        "purchases": [
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" },
+            { "id": 23, "name": "Chinelo de Borracha", "category": "calçados", "price": 29.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 74,
+        "name": "Yolanda Ramos",
+        "age": 38,
+        "purchases": [
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" },
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" }
+        ]
+    },
+    {
+        "id": 75,
+        "name": "Zélio Moura",
+        "age": 49,
+        "purchases": [
+            { "id": 21, "name": "Bota de Couro", "category": "calçados", "price": 249.99, "color": "marrom" },
+            { "id": 16, "name": "Jaqueta de Couro", "category": "vestuário", "price": 299.99, "color": "preto" },
+            { "id": 25, "name": "Cinto de Couro", "category": "acessórios", "price": 59.99, "color": "marrom" },
+            { "id": 26, "name": "Carteira de Couro", "category": "acessórios", "price": 79.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 76,
+        "name": "Adriana Gomes",
+        "age": 33,
+        "purchases": [
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 12, "name": "Tablet 10 Polegadas", "category": "eletrônicos", "price": 899.99, "color": "preto" },
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 77,
+        "name": "Bento Saraiva",
+        "age": 20,
+        "purchases": [
+            { "id": 8, "name": "Boné Estiloso", "category": "acessórios", "price": 39.99, "color": "preto" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" }
+        ]
+    },
+    {
+        "id": 78,
+        "name": "Cristiane Figueiredo",
+        "age": 45,
+        "purchases": [
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" },
+            { "id": 7, "name": "Sandália Casual", "category": "calçados", "price": 69.99, "color": "bege" }
+        ]
+    },
+    {
+        "id": 79,
+        "name": "Danilo Amorim",
+        "age": 26,
+        "purchases": [
+            { "id": 35, "name": "Teclado Mecânico", "category": "eletrônicos", "price": 349.99, "color": "preto" },
+            { "id": 15, "name": "Mouse Sem Fio", "category": "eletrônicos", "price": 59.99, "color": "preto" },
+            { "id": 32, "name": "Livro de Ficção Científica", "category": "livros", "price": 49.99, "color": "vermelho" }
+        ]
+    },
+    {
+        "id": 80,
+        "name": "Eliane Nascimento",
+        "age": 57,
+        "purchases": [
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 81,
+        "name": "Francisco Leite",
+        "age": 31,
+        "purchases": [
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 82,
+        "name": "Giovana Vidal",
+        "age": 25,
+        "purchases": [
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" },
+            { "id": 7, "name": "Sandália Casual", "category": "calçados", "price": 69.99, "color": "bege" },
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" }
+        ]
+    },
+    {
+        "id": 83,
+        "name": "Humberto Xavier",
+        "age": 40,
+        "purchases": [
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" },
+            { "id": 24, "name": "Sapato Social", "category": "calçados", "price": 199.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 84,
+        "name": "Iris Couto",
+        "age": 18,
+        "purchases": [
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" },
+            { "id": 23, "name": "Chinelo de Borracha", "category": "calçados", "price": 29.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 85,
+        "name": "Jeferson Lima",
+        "age": 36,
+        "purchases": [
+            { "id": 16, "name": "Jaqueta de Couro", "category": "vestuário", "price": 299.99, "color": "preto" },
+            { "id": 21, "name": "Bota de Couro", "category": "calçados", "price": 249.99, "color": "marrom" },
+            { "id": 27, "name": "Perfume Masculino", "category": "beleza", "price": 189.99, "color": "dourado" },
+            { "id": 25, "name": "Cinto de Couro", "category": "acessórios", "price": 59.99, "color": "marrom" }
+        ]
+    },
+    {
+        "id": 86,
+        "name": "Keila Andrade",
+        "age": 43,
+        "purchases": [
+            { "id": 19, "name": "Blusa Social", "category": "vestuário", "price": 89.99, "color": "azul" },
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" },
+            { "id": 24, "name": "Sapato Social", "category": "calçados", "price": 199.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 87,
+        "name": "Leonardo Campos",
+        "age": 29,
+        "purchases": [
+            { "id": 13, "name": "Câmera de Ação", "category": "eletrônicos", "price": 649.99, "color": "preto" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" }
+        ]
+    },
+    {
+        "id": 88,
+        "name": "Mirela Brandão",
+        "age": 32,
+        "purchases": [
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" },
+            { "id": 18, "name": "Moletom com Capuz", "category": "vestuário", "price": 119.99, "color": "cinza" },
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 89,
+        "name": "Nilton Castro",
+        "age": 60,
+        "purchases": [
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" },
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" },
+            { "id": 26, "name": "Carteira de Couro", "category": "acessórios", "price": 79.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 90,
+        "name": "Odalys Ferraz",
+        "age": 22,
+        "purchases": [
+            { "id": 12, "name": "Tablet 10 Polegadas", "category": "eletrônicos", "price": 899.99, "color": "preto" },
+            { "id": 31, "name": "Livro de Programação", "category": "livros", "price": 79.99, "color": "azul" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 91,
+        "name": "Pedro Quiroga",
+        "age": 55,
+        "purchases": [
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 32, "name": "Livro de Ficção Científica", "category": "livros", "price": 49.99, "color": "vermelho" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" }
+        ]
+    },
+    {
+        "id": 92,
+        "name": "Quezia Maciel",
+        "age": 28,
+        "purchases": [
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" },
+            { "id": 30, "name": "Protetor Solar FPS 60", "category": "beleza", "price": 39.99, "color": "branco" },
+            { "id": 17, "name": "Vestido Floral", "category": "vestuário", "price": 129.99, "color": "rosa" }
+        ]
+    },
+    {
+        "id": 93,
+        "name": "Rodrigo Maia",
+        "age": 41,
+        "purchases": [
+            { "id": 11, "name": "Notebook Ultrafino", "category": "eletrônicos", "price": 3299.99, "color": "prata" },
+            { "id": 2, "name": "Relógio Inteligente", "category": "eletrônicos", "price": 199.99, "color": "prata" },
+            { "id": 35, "name": "Teclado Mecânico", "category": "eletrônicos", "price": 349.99, "color": "preto" },
+            { "id": 15, "name": "Mouse Sem Fio", "category": "eletrônicos", "price": 59.99, "color": "preto" }
+        ]
+    },
+    {
+        "id": 94,
+        "name": "Sueli Passos",
+        "age": 47,
+        "purchases": [
+            { "id": 19, "name": "Blusa Social", "category": "vestuário", "price": 89.99, "color": "azul" },
+            { "id": 22, "name": "Sapatilha Elegante", "category": "calçados", "price": 119.99, "color": "nude" },
+            { "id": 28, "name": "Perfume Feminino", "category": "beleza", "price": 219.99, "color": "rosa" }
+        ]
+    },
+    {
+        "id": 95,
+        "name": "Tulio Barbosa",
+        "age": 24,
+        "purchases": [
+            { "id": 8, "name": "Boné Estiloso", "category": "acessórios", "price": 39.99, "color": "preto" },
+            { "id": 18, "name": "Moletom com Capuz", "category": "vestuário", "price": 119.99, "color": "cinza" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" }
+        ]
+    },
+    {
+        "id": 96,
+        "name": "Úrsula Cavalcante",
+        "age": 35,
+        "purchases": [
+            { "id": 10, "name": "Óculos de Sol", "category": "acessórios", "price": 89.99, "color": "marrom" },
+            { "id": 7, "name": "Sandália Casual", "category": "calçados", "price": 69.99, "color": "bege" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" },
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 97,
+        "name": "Valter Moraes",
+        "age": 53,
+        "purchases": [
+            { "id": 24, "name": "Sapato Social", "category": "calçados", "price": 199.99, "color": "preto" },
+            { "id": 16, "name": "Jaqueta de Couro", "category": "vestuário", "price": 299.99, "color": "preto" },
+            { "id": 27, "name": "Perfume Masculino", "category": "beleza", "price": 189.99, "color": "dourado" }
+        ]
+    },
+    {
+        "id": 98,
+        "name": "Walkyria Simões",
+        "age": 30,
+        "purchases": [
+            { "id": 5, "name": "Calça Jeans Slim", "category": "vestuário", "price": 99.99, "color": "azul" },
+            { "id": 4, "name": "Camiseta Estampada", "category": "vestuário", "price": 49.99, "color": "branco" },
+            { "id": 1, "name": "Fones de Ouvido Sem Fio", "category": "eletrônicos", "price": 129.99, "color": "preto" },
+            { "id": 3, "name": "Caixa de Som Bluetooth", "category": "eletrônicos", "price": 89.99, "color": "azul" }
+        ]
+    },
+    {
+        "id": 99,
+        "name": "Xande Oliveira",
+        "age": 38,
+        "purchases": [
+            { "id": 13, "name": "Câmera de Ação", "category": "eletrônicos", "price": 649.99, "color": "preto" },
+            { "id": 6, "name": "Tênis Esportivo", "category": "calçados", "price": 149.99, "color": "vermelho" },
+            { "id": 20, "name": "Short Esportivo", "category": "vestuário", "price": 59.99, "color": "verde" },
+            { "id": 14, "name": "Carregador Portátil", "category": "eletrônicos", "price": 79.99, "color": "branco" }
+        ]
+    },
+    {
+        "id": 100,
+        "name": "Yeda Meireles",
+        "age": 64,
+        "purchases": [
+            { "id": 34, "name": "Agenda Executiva", "category": "livros", "price": 59.99, "color": "preto" },
+            { "id": 33, "name": "Livro de Autoajuda", "category": "livros", "price": 44.99, "color": "amarelo" },
+            { "id": 29, "name": "Hidratante Corporal", "category": "beleza", "price": 49.99, "color": "branco" },
+            { "id": 9, "name": "Mochila Executiva", "category": "acessórios", "price": 159.99, "color": "cinza" }
+        ]
+    }
+]

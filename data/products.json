@@ -1,0 +1,247 @@
+[
+    {
+        "id": 1,
+        "name": "Fones de Ouvido Sem Fio",
+        "category": "eletrônicos",
+        "price": 129.99,
+        "color": "preto"
+    },
+    {
+        "id": 2,
+        "name": "Relógio Inteligente",
+        "category": "eletrônicos",
+        "price": 199.99,
+        "color": "prata"
+    },
+    {
+        "id": 3,
+        "name": "Caixa de Som Bluetooth",
+        "category": "eletrônicos",
+        "price": 89.99,
+        "color": "azul"
+    },
+    {
+        "id": 4,
+        "name": "Camiseta Estampada",
+        "category": "vestuário",
+        "price": 49.99,
+        "color": "branco"
+    },
+    {
+        "id": 5,
+        "name": "Calça Jeans Slim",
+        "category": "vestuário",
+        "price": 99.99,
+        "color": "azul"
+    },
+    {
+        "id": 6,
+        "name": "Tênis Esportivo",
+        "category": "calçados",
+        "price": 149.99,
+        "color": "vermelho"
+    },
+    {
+        "id": 7,
+        "name": "Sandália Casual",
+        "category": "calçados",
+        "price": 69.99,
+        "color": "bege"
+    },
+    {
+        "id": 8,
+        "name": "Boné Estiloso",
+        "category": "acessórios",
+        "price": 39.99,
+        "color": "preto"
+    },
+    {
+        "id": 9,
+        "name": "Mochila Executiva",
+        "category": "acessórios",
+        "price": 159.99,
+        "color": "cinza"
+    },
+    {
+        "id": 10,
+        "name": "Óculos de Sol",
+        "category": "acessórios",
+        "price": 89.99,
+        "color": "marrom"
+    },
+    {
+        "id": 11,
+        "name": "Notebook Ultrafino",
+        "category": "eletrônicos",
+        "price": 3299.99,
+        "color": "prata"
+    },
+    {
+        "id": 12,
+        "name": "Tablet 10 Polegadas",
+        "category": "eletrônicos",
+        "price": 899.99,
+        "color": "preto"
+    },
+    {
+        "id": 13,
+        "name": "Câmera de Ação",
+        "category": "eletrônicos",
+        "price": 649.99,
+        "color": "preto"
+    },
+    {
+        "id": 14,
+        "name": "Carregador Portátil",
+        "category": "eletrônicos",
+        "price": 79.99,
+        "color": "branco"
+    },
+    {
+        "id": 15,
+        "name": "Mouse Sem Fio",
+        "category": "eletrônicos",
+        "price": 59.99,
+        "color": "preto"
+    },
+    {
+        "id": 16,
+        "name": "Jaqueta de Couro",
+        "category": "vestuário",
+        "price": 299.99,
+        "color": "preto"
+    },
+    {
+        "id": 17,
+        "name": "Vestido Floral",
+        "category": "vestuário",
+        "price": 129.99,
+        "color": "rosa"
+    },
+    {
+        "id": 18,
+        "name": "Moletom com Capuz",
+        "category": "vestuário",
+        "price": 119.99,
+        "color": "cinza"
+    },
+    {
+        "id": 19,
+        "name": "Blusa Social",
+        "category": "vestuário",
+        "price": 89.99,
+        "color": "azul"
+    },
+    {
+        "id": 20,
+        "name": "Short Esportivo",
+        "category": "vestuário",
+        "price": 59.99,
+        "color": "verde"
+    },
+    {
+        "id": 21,
+        "name": "Bota de Couro",
+        "category": "calçados",
+        "price": 249.99,
+        "color": "marrom"
+    },
+    {
+        "id": 22,
+        "name": "Sapatilha Elegante",
+        "category": "calçados",
+        "price": 119.99,
+        "color": "nude"
+    },
+    {
+        "id": 23,
+        "name": "Chinelo de Borracha",
+        "category": "calçados",
+        "price": 29.99,
+        "color": "azul"
+    },
+    {
+        "id": 24,
+        "name": "Sapato Social",
+        "category": "calçados",
+        "price": 199.99,
+        "color": "preto"
+    },
+    {
+        "id": 25,
+        "name": "Cinto de Couro",
+        "category": "acessórios",
+        "price": 59.99,
+        "color": "marrom"
+    },
+    {
+        "id": 26,
+        "name": "Carteira de Couro",
+        "category": "acessórios",
+        "price": 79.99,
+        "color": "preto"
+    },
+    {
+        "id": 27,
+        "name": "Perfume Masculino",
+        "category": "beleza",
+        "price": 189.99,
+        "color": "dourado"
+    },
+    {
+        "id": 28,
+        "name": "Perfume Feminino",
+        "category": "beleza",
+        "price": 219.99,
+        "color": "rosa"
+    },
+    {
+        "id": 29,
+        "name": "Hidratante Corporal",
+        "category": "beleza",
+        "price": 49.99,
+        "color": "branco"
+    },
+    {
+        "id": 30,
+        "name": "Protetor Solar FPS 60",
+        "category": "beleza",
+        "price": 39.99,
+        "color": "branco"
+    },
+    {
+        "id": 31,
+        "name": "Livro de Programação",
+        "category": "livros",
+        "price": 79.99,
+        "color": "azul"
+    },
+    {
+        "id": 32,
+        "name": "Livro de Ficção Científica",
+        "category": "livros",
+        "price": 49.99,
+        "color": "vermelho"
+    },
+    {
+        "id": 33,
+        "name": "Livro de Autoajuda",
+        "category": "livros",
+        "price": 44.99,
+        "color": "amarelo"
+    },
+    {
+        "id": 34,
+        "name": "Agenda Executiva",
+        "category": "livros",
+        "price": 59.99,
+        "color": "preto"
+    },
+    {
+        "id": 35,
+        "name": "Teclado Mecânico",
+        "category": "eletrônicos",
+        "price": 349.99,
+        "color": "preto"
+    }
+]
